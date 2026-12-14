@@ -1,84 +1,75 @@
-<p align="center">
-  <!-- <img src="https://github.com/Arvind13s/Arvind13s/blob/main/Video.gif?raw=true" alt="Arvind Singh Intro Banner" /> -->
-</p>
-
-<h1 align="center">Hi 👋, I'm Arvind Singh</h1>
+<h1 align="center">Hi, I'm Arvind Singh 👋</h1>
 
 <p align="center">
-  🎓 B.Tech CSE (AI & ML) @ GLA University | 💻 Developer | 🚀 Tech Enthusiast
+  <b>AI/ML Engineer (Fresher) · Python · Deep Learning · Agentic AI</b><br>
+  B.Tech CSE (AI & ML), GLA University
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20Work-AI%2FML%20Engineer-brightgreen?style=for-the-badge" alt="Open to work">
+  <a href="mailto:singharvind1352@gmail.com"><img src="https://img.shields.io/badge/Email-singharvind1352%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🔭 I'm currently working on: ML models, deep learning projects, and full stack web/mobile apps  
-- 💼 Internship @ Hindalco Industries,IIT BHU, Ethara AI 
-- 🌱 Currently exploring: scalable ML systems and advanced ML Algorithms
-- 🧠 I love solving real-world problems through code, and I actively participate in hackathons  
-- 📫 Reach me at: [singharvind1352@gmail.com](mailto:singharvind1352@gmail.com) | [LinkedIn](https://linkedin.com/in/arvind-singh-881b02219)
+I build machine learning and AI projects, from CNN-based image classifiers to an autonomous AI agent that runs in the terminal. I'm a fresher looking for an **AI/ML Engineer** role where I can keep learning and ship real products.
 
----
-
-### ⚡ Tech Stack
-
-#### Languages  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)
-
-#### Frameworks & Libraries  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-#### Databases  
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-#### Cloud & DevOps  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+- 🔭 Working on: deep learning models and AI agents
+- 🌱 Exploring: scalable ML systems and advanced ML algorithms
+- 🏆 I take part in hackathons and enjoy solving real-world problems with code
 
 ---
 
-### 🚀 Featured Projects
+## 💼 Experience
 
-| Project | Description | Stack |
-|--------|-------------|-------|
-| [🧪 Malaria Detection](https://github.com/Arvind13s/Malaria-Detection-Using-CNN) | CNN-based model to detect malaria from blood smear images | Python, TensorFlow |
-| [🌊 Oil Spill Detection](https://github.com/Arvind13s/Oil-Spill-Detection-Using-Satellite-Images) | Deep Learning-based detection system for satellite images | Python, CNN, RF |
-| [💬 Chimera](https://github.com/Arvind13s/Chimera) | an Agentic AI that lives in your terminal | Python, MoviePy + FFmpeg, Llama 3 on Groq, Edge‑TTS |
-| [✅ Automatic Interview Scheduling System](https://github.com/Arvind13s/interview-scheduler) | Backend REST API developed in Java Spring Boot that allows interviewers to set availability | Java, Spring Boot, REST API |
+| Where | What I worked on |
+|-------|------------------|
+| **Hindalco Industries** (Intern) | [One line: what you built or analysed, and the result] |
+| **IIT BHU** (Intern) | [One line: what you built or analysed, and the result] |
+| **Ethara AI** (Intern) | [One line: what you built or analysed, and the result] |
+
+<!-- Replace the brackets with real details. Numbers help, e.g. "improved accuracy from X% to Y%". Delete any row you can't describe honestly. -->
 
 ---
 
-### 📈 GitHub Stats
+## 🚀 Featured Projects
 
-<div align="center">
-  
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arvind13s&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&include_all_commits=true)](https://github.com/Arvind13s)
+| Project | What it does | Tech |
+|---------|--------------|------|
+| [**Chimera**](https://github.com/Arvind13s/Chimera) | An agentic AI that lives in your terminal and autonomously creates 50-60 second vertical videos with its own script, voice, and visuals. | Python, Llama 3 (Groq), MoviePy, FFmpeg, Edge-TTS |
+| [**Malaria Detection**](https://github.com/Arvind13s/Malaria-detection-using-CNN) | Web app where you upload a blood smear image and a CNN predicts whether the cell is parasitized. | Python, TensorFlow, CNN |
+| [**Oil Spill Detection**](https://github.com/Arvind13s/Oil-Spill-Detection-Using-Satellite-Images) | Web-based tool that classifies satellite images for oil spills using a CNN with VGG16. | Python, TensorFlow, VGG16 |
+| [**Interview Scheduler**](https://github.com/Arvind13s/interview-scheduler) | Backend REST API where interviewers set availability and candidates book, manage, and reschedule slots. | Java, Spring Boot, REST API |
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Arvind13s&theme=tokyonight&hide_border=true)](https://github.com/Arvind13s)
+---
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arvind13s&theme=tokyonight&hide_border=true&layout=compact&langs_count=8)](https://github.com/Arvind13s)
+## 🛠️ Tech Stack
 
-</div>
+**AI / ML**
+
+![Python](https://skillicons.dev/icons?i=py,tensorflow)
+
+<!-- Add PyTorch, Hugging Face, scikit-learn, NumPy, Pandas ONLY if you have really used them in a project. -->
+
+**Backend & Databases**
+
+![Backend](https://skillicons.dev/icons?i=java,spring,nodejs,express,mysql,postgres,mongodb)
+
+**Cloud & Tools**
+
+![Tools](https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github)
+
+**Frontend (secondary)**
+
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,js,ts,flutter)
+
+---
+
+## 🤝 Let's Connect
+
+I'm actively looking for AI/ML opportunities. If you're hiring or want to collaborate, feel free to reach out:
+
+📧 [singharvind1352@gmail.com](mailto:singharvind1352@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
